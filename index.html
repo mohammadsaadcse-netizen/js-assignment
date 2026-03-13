@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+</head>
+
+<body>
+
+    <h1>My First Web Page</h1>
+
+    <p id="intro">
+        Hello! My name is Mohammad Saad. 
+        I am a Computer Science and engineering student and currently learning web development. 
+        I am practicing HTML, CSS, and JavaScript to build websites. 
+        I enjoy learning new technologies and improving my programming skills. 
+        This is my first simple web page.
+    </p>
+
+    <img src="saad.jpg" alt="My Photo" width="300">
+
+    <br><br>
+
+    <button onclick="changeColor()">Change Background Color</button>
+    <button onclick="showMessage()">Show Alert</button>
+    <button onclick="hideParagraph()">Hide Paragraph</button>
+
+    <script>
+        function changeColor() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+
+        function showMessage() {
+            alert("Welcome to JavaScript!");
+        }
+
+        function hideParagraph() {
+            document.getElementById("intro").style.display = "none";
+        }
+    </script>
+
+    <!--
+    1) What is JavaScript used for?
+    JavaScript is used to make web pages interactive and dynamic. 
+    It can change content, show messages, handle user actions like clicks, 
+    and modify the style of a webpage.
+
+    2) What does onclick do?
+    The onclick attribute executes a JavaScript function when the user clicks on an element 
+    such as a button.
+    -->
+
+</body>
+</html>
